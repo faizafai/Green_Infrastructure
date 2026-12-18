@@ -1,0 +1,23 @@
+scope,parameter,value,unit,source_id
+rain_garden,unit_installation_cost,75.35,USD/m2,S1
+rain_garden,unit_annual_maintenance_cost,3.66,USD/m2/year,S1
+rain_garden,lifespan,30,years,S1
+rain_barrels,unit_installation_cost,218.84,USD/four_barrel_set,S1
+rain_barrels,unit_annual_maintenance_cost,0,USD/four_barrel_set/year,S1
+rain_barrels,lifespan,20,years,S1
+permeable_pavement,unit_installation_cost,76.42,USD/m2,S1
+permeable_pavement,unit_annual_maintenance_cost,0.39,USD/m2/year,S1
+permeable_pavement,lifespan,25,years,S1
+rain_garden,garden_to_impervious_area_ratio,0.2,fraction,S1
+rain_garden,ponding_depth,0.15,m,S1
+rain_barrels,barrel_count,4,count/set,S1
+rain_barrels,set_storage_capacity,0.76,m3/set,S1
+rain_garden,diy_installation_cost_lower,3,USD/ft2,S2
+rain_garden,diy_installation_cost_upper,5,USD/ft2,S2
+rain_garden,professional_installation_cost_lower,10,USD/ft2,S2
+rain_garden,professional_installation_cost_upper,15,USD/ft2,S2
+portland,marginal_water_rate,3.21,USD/HCF,S3
+portland,gallons_per_hcf,748,US gal/HCF,S3
+portland,monthly_stormwater_charge,7.75,USD/billing_unit/month,S4
+portland,impervious_area_per_billing_unit,1200,ft2/billing_unit,S4
+portland,annual_precipitation_normal,48.12,in/year,S5
